@@ -19,7 +19,6 @@ class LazyImport(_DeferredImportExceptionContextManager):
     For installed modules: executes the import immediately.
     For uninstalled modules: captures the error and defers it until check() is called.
     For installed modules that fail to load (OSError): captures the error and defers it too.
-
     """
 
     def __init__(self, message: str = DEFAULT_IMPORT_ERROR_MSG) -> None:
